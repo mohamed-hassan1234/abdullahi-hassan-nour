@@ -1,0 +1,2460 @@
+{
+  "course": {
+    "title": "Tailwind CSS Complete Beginner Guide",
+    "subtitle": "Learn Tailwind CSS Utility Classes Through Interactive Examples"
+  },
+  "slides": [
+    {
+      "id": 1,
+      "type": "cover",
+      "category": "Introduction",
+      "title": "Tailwind CSS Complete Beginner Guide",
+      "subtitle": "Learn Tailwind CSS Utility Classes Through Interactive Examples",
+      "explanation": "Tailwind CSS waa utility-first CSS framework. Waxaad style-ka ku qortaa HTML-ka gudahiisa adigoo isticmaalaya classes.",
+      "badges": [
+        "HTML5",
+        "Tailwind v3 CDN",
+        "Vanilla JS",
+        "Interactive"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "overview",
+      "category": "Introduction",
+      "title": "Course Overview",
+      "subtitle": "Waxa aad baran doonto casharkan",
+      "items": [
+        {
+          "title": "Utility Classes",
+          "text": "Baro classes-ka ugu muhiimsan ee Tailwind."
+        },
+        {
+          "title": "Live Previews",
+          "text": "Arag code iyo output isla markiiba."
+        },
+        {
+          "title": "Real Components",
+          "text": "Dhis buttons, cards, navbar, forms."
+        },
+        {
+          "title": "Quiz & Cheat Sheet",
+          "text": "Isku day quiz oo isticmaal cheat sheet."
+        }
+      ],
+      "explanation": "Casharku wuxuu u qaybsan yahay topics yar yar — hal fikrad slide kasta."
+    },
+    {
+      "id": 3,
+      "type": "objectives",
+      "category": "Introduction",
+      "title": "Learning Objectives",
+      "objectives": [
+        "Faham waxa Tailwind CSS yahay iyo sida loo isticmaalo.",
+        "Adeegso Background, Text Color, Padding, Margin, Width, Height.",
+        "Samee layouts adigoo isticmaalaya Flexbox iyo Grid.",
+        "Isticmaal Hover, Transition, Animation, iyo Responsive Design.",
+        "Dhis components dhab ah oo responsive ah.",
+        "Ka fogow khaladaadka caadiga ah ee bilowga ah."
+      ]
+    },
+    {
+      "id": 4,
+      "type": "lesson",
+      "category": "Introduction",
+      "title": "What is Tailwind CSS?",
+      "subtitle": "Utility-first CSS framework",
+      "definition": "Tailwind CSS waa qalab CSS ah oo kuu siinaya classes diyaar ah sida bg-blue-500, p-4, flex.",
+      "syntax": "class=\"utility-class\"",
+      "classes": [
+        "bg-blue-500",
+        "text-white",
+        "p-4",
+        "rounded-lg",
+        "flex"
+      ],
+      "examples": [
+        {
+          "title": "Simple styled div",
+          "code": "<div class=\"bg-blue-500 text-white p-4 rounded-lg\">Hello Tailwind</div>",
+          "explanation": "Classes-ka waxay si toos ah u style-gareeyaan element-ka.",
+          "classExplanations": [
+            {
+              "class": "bg-blue-500",
+              "meaning": "background buluug ah"
+            },
+            {
+              "class": "text-white",
+              "meaning": "qoraal cad"
+            },
+            {
+              "class": "p-4",
+              "meaning": "padding dhanka dhammaan"
+            },
+            {
+              "class": "rounded-lg",
+              "meaning": "geeso wareegsan"
+            }
+          ]
+        }
+      ],
+      "note": "Tailwind ma baahna inaad CSS file gaar ah qorto si aad u bilowdo.",
+      "challenge": "Samee div leh purple background iyo white text.",
+      "answer": "Isticmaal bg-purple-500 text-white p-4 rounded-lg",
+      "answerCode": "<div class=\"bg-purple-500 text-white p-4 rounded-lg\">My Box</div>"
+    },
+    {
+      "id": 5,
+      "type": "comparison",
+      "category": "Introduction",
+      "title": "Traditional CSS vs Tailwind CSS",
+      "definition": "Traditional CSS waxaad qortaa rules file gaar ah. Tailwind waxaad isticmaashaa classes HTML-ka dhexdiisa.",
+      "leftTitle": "Traditional CSS",
+      "leftCode": "<button class=\"btn\">Save</button>\n\n/* style.css */\n.btn {\n  background: #2563eb;\n  color: white;\n  padding: 12px 24px;\n  border-radius: 8px;\n}",
+      "leftPoints": [
+        "CSS file gaar ah",
+        "Magacyo custom ah",
+        "Badanaa file badan"
+      ],
+      "rightTitle": "Tailwind CSS",
+      "rightCode": "<button class=\"bg-blue-600 text-white px-6 py-3 rounded-lg\">\n  Save\n</button>",
+      "rightPoints": [
+        "Classes diyaar ah",
+        "HTML + classes",
+        "Degdeg ah in la barto"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "lesson",
+      "category": "Introduction",
+      "title": "Understanding Utility-First Classes",
+      "definition": "Utility-first macnaheedu waa class kasta waxay qabataa hal shaqo oo keliya.",
+      "syntax": "one-class = one-style",
+      "classes": [
+        "text-center",
+        "font-bold",
+        "mt-4",
+        "shadow-md"
+      ],
+      "examples": [
+        {
+          "title": "Multiple utilities",
+          "code": "<p class=\"text-center font-bold text-xl text-indigo-600 mt-4\">Utility First</p>",
+          "explanation": "Class kasta waa qayb yar oo style ah.",
+          "classExplanations": [
+            {
+              "class": "text-center",
+              "meaning": "qoraalka dhexda"
+            },
+            {
+              "class": "font-bold",
+              "meaning": "qoraal culus"
+            },
+            {
+              "class": "text-xl",
+              "meaning": "cabbir weyn"
+            },
+            {
+              "class": "text-indigo-600",
+              "meaning": "midab indigo"
+            },
+            {
+              "class": "mt-4",
+              "meaning": "margin kor"
+            }
+          ]
+        }
+      ],
+      "challenge": "Ku dar shadow-md paragraph-ka kor ku xusan.",
+      "answer": "Ku dar class shadow-md",
+      "answerCode": "<p class=\"text-center font-bold text-xl text-indigo-600 mt-4 shadow-md\">Utility First</p>"
+    },
+    {
+      "id": 7,
+      "type": "lesson",
+      "category": "Introduction",
+      "title": "Tailwind Class Syntax",
+      "definition": "Syntax-ka Tailwind waa: prefix-value. Tusaale: bg-blue-500, p-4, flex.",
+      "syntax": "{property}-{value}",
+      "classes": [
+        "bg-red-500",
+        "text-lg",
+        "px-4",
+        "hover:bg-blue-600",
+        "md:flex"
+      ],
+      "examples": [
+        {
+          "title": "Syntax breakdown",
+          "code": "<div class=\"bg-slate-100 border-2 border-indigo-500 p-6 rounded-xl\">Syntax Example</div>",
+          "explanation": "bg = background, border = xadka, p = padding, rounded = geeso.",
+          "classExplanations": [
+            {
+              "class": "bg-slate-100",
+              "meaning": "background caddaan khafiif ah"
+            },
+            {
+              "class": "border-2",
+              "meaning": "xadka 2px"
+            },
+            {
+              "class": "border-indigo-500",
+              "meaning": "midabka xadka"
+            },
+            {
+              "class": "p-6",
+              "meaning": "padding"
+            },
+            {
+              "class": "rounded-xl",
+              "meaning": "geeso weyn"
+            }
+          ]
+        }
+      ],
+      "mistake": {
+        "wrong": "background-blue-500",
+        "correct": "bg-blue-500",
+        "reason": "Tailwind wuxuu isticmaalaa bg-, ma aha background-."
+      },
+      "challenge": "Samee box leh border-4 iyo border-cyan-500."
+    },
+    {
+      "id": 8,
+      "type": "lesson",
+      "category": "Spacing",
+      "title": "Understanding the Tailwind Spacing Scale",
+      "definition": "Spacing scale waa nidaam tirooyin ah. p-1 waa yar, p-4 waa dhexdhexaad, p-16 waa weyn.",
+      "syntax": "p-{number} | m-{number}",
+      "classes": [
+        "p-1",
+        "p-2",
+        "p-4",
+        "p-8",
+        "p-16",
+        "m-4",
+        "gap-4"
+      ],
+      "visualDemo": {
+        "kind": "boxes",
+        "boxClass": "bg-indigo-500 text-white text-xs rounded min-w-[40px]",
+        "items": [
+          {
+            "class": "p-1",
+            "label": "1"
+          },
+          {
+            "class": "p-2",
+            "label": "2"
+          },
+          {
+            "class": "p-4",
+            "label": "4"
+          },
+          {
+            "class": "p-8",
+            "label": "8"
+          },
+          {
+            "class": "p-12",
+            "label": "12"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "title": "Spacing in action",
+          "code": "<div class=\"p-4 m-4 bg-cyan-100 border border-cyan-300 rounded-lg\">Spacing Box</div>",
+          "explanation": "p-4 = padding gudaha, m-4 = margin dibadda.",
+          "classExplanations": [
+            {
+              "class": "p-4",
+              "meaning": "padding gudaha"
+            },
+            {
+              "class": "m-4",
+              "meaning": "margin dibadda"
+            }
+          ]
+        }
+      ],
+      "challenge": "Beddel p-4 → p-8 si aad u aragto farqi."
+    },
+    {
+      "id": 9,
+      "type": "lesson",
+      "category": "Colors",
+      "title": "Background Colors",
+      "definition": "Background classes waxay beddelaan midabka gadaasha element-ka.",
+      "syntax": "bg-{color}-{shade}",
+      "classes": [
+        "bg-white",
+        "bg-black",
+        "bg-red-500",
+        "bg-blue-500",
+        "bg-green-500",
+        "bg-yellow-500",
+        "bg-purple-500",
+        "bg-pink-500",
+        "bg-orange-500",
+        "bg-indigo-500",
+        "bg-gray-500",
+        "bg-slate-500",
+        "bg-cyan-500",
+        "bg-lime-500",
+        "bg-emerald-500",
+        "bg-teal-500",
+        "bg-sky-500"
+      ],
+      "visualDemo": {
+        "kind": "palette",
+        "title": "Red Shades",
+        "items": [
+          {
+            "class": "bg-red-50",
+            "label": "50"
+          },
+          {
+            "class": "bg-red-100",
+            "label": "100"
+          },
+          {
+            "class": "bg-red-200",
+            "label": "200"
+          },
+          {
+            "class": "bg-red-300",
+            "label": "300"
+          },
+          {
+            "class": "bg-red-400",
+            "label": "400"
+          },
+          {
+            "class": "bg-red-500",
+            "label": "500"
+          },
+          {
+            "class": "bg-red-600",
+            "label": "600"
+          },
+          {
+            "class": "bg-red-700",
+            "label": "700"
+          },
+          {
+            "class": "bg-red-800",
+            "label": "800"
+          },
+          {
+            "class": "bg-red-900",
+            "label": "900"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "title": "Blue Button",
+          "code": "<button class=\"bg-blue-500 text-white px-6 py-3 rounded-lg\">Save</button>",
+          "explanation": "bg-blue-500 wuxuu button-ka siinayaa background buluug ah.",
+          "classExplanations": [
+            {
+              "class": "bg-blue-500",
+              "meaning": "background buluug"
+            },
+            {
+              "class": "text-white",
+              "meaning": "qoraal cad"
+            },
+            {
+              "class": "px-6",
+              "meaning": "padding horizontal"
+            },
+            {
+              "class": "py-3",
+              "meaning": "padding vertical"
+            },
+            {
+              "class": "rounded-lg",
+              "meaning": "geeso wareegsan"
+            }
+          ]
+        }
+      ],
+      "mistake": {
+        "wrong": "color-white",
+        "correct": "text-white",
+        "reason": "Tailwind wuxuu isticmaalaa text-white, ma isticmaalo color-white."
+      },
+      "challenge": "Samee button leh green background, white text iyo rounded corners.",
+      "answer": "bg-green-500 text-white px-6 py-3 rounded-lg",
+      "answerCode": "<button class=\"bg-green-500 text-white px-6 py-3 rounded-lg\">Go</button>"
+    },
+    {
+      "id": 10,
+      "type": "lesson",
+      "category": "Colors",
+      "title": "Text Colors",
+      "definition": "Text Color wuxuu beddelaa midabka qoraalka.",
+      "syntax": "text-{color}-{shade}",
+      "classes": [
+        "text-white",
+        "text-black",
+        "text-red-500",
+        "text-blue-500",
+        "text-green-500",
+        "text-yellow-500",
+        "text-purple-500",
+        "text-pink-500",
+        "text-orange-500",
+        "text-gray-500",
+        "text-slate-500",
+        "text-cyan-500"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"grid grid-cols-2 sm:grid-cols-3 gap-2\"><p class=\"text-red-500 font-semibold\">text-red-500</p><p class=\"text-blue-500 font-semibold\">text-blue-500</p><p class=\"text-green-500 font-semibold\">text-green-500</p><p class=\"text-purple-500 font-semibold\">text-purple-500</p><p class=\"text-cyan-500 font-semibold\">text-cyan-500</p><p class=\"text-orange-500 font-semibold\">text-orange-500</p></div>"
+      },
+      "examples": [
+        {
+          "title": "Colored heading",
+          "code": "<h2 class=\"text-3xl font-bold text-indigo-600\">Welcome</h2>",
+          "explanation": "text-indigo-600 wuxuu heading-ka midab siinayaa.",
+          "classExplanations": [
+            {
+              "class": "text-3xl",
+              "meaning": "cabbir weyn"
+            },
+            {
+              "class": "font-bold",
+              "meaning": "culus"
+            },
+            {
+              "class": "text-indigo-600",
+              "meaning": "midab indigo"
+            }
+          ]
+        }
+      ],
+      "mistake": {
+        "wrong": "color-white",
+        "correct": "text-white",
+        "reason": "Qoraalka cad waa text-white."
+      },
+      "challenge": "Samee paragraph leh text-pink-500."
+    },
+    {
+      "id": 11,
+      "type": "lesson",
+      "category": "Typography",
+      "title": "Font Size",
+      "definition": "Font Size wuxuu beddelaa cabbirka qoraalka.",
+      "syntax": "text-{size}",
+      "classes": [
+        "text-xs",
+        "text-sm",
+        "text-base",
+        "text-lg",
+        "text-xl",
+        "text-2xl",
+        "text-3xl",
+        "text-4xl",
+        "text-5xl",
+        "text-6xl",
+        "text-7xl",
+        "text-8xl",
+        "text-9xl"
+      ],
+      "visualDemo": {
+        "kind": "sizes",
+        "items": [
+          {
+            "class": "text-xs",
+            "text": "text-xs — Tailwind"
+          },
+          {
+            "class": "text-sm",
+            "text": "text-sm — Tailwind"
+          },
+          {
+            "class": "text-base",
+            "text": "text-base — Tailwind"
+          },
+          {
+            "class": "text-lg",
+            "text": "text-lg — Tailwind"
+          },
+          {
+            "class": "text-xl",
+            "text": "text-xl — Tailwind"
+          },
+          {
+            "class": "text-2xl",
+            "text": "text-2xl — Tailwind"
+          },
+          {
+            "class": "text-3xl",
+            "text": "text-3xl — Tailwind"
+          },
+          {
+            "class": "text-4xl",
+            "text": "text-4xl — Tailwind"
+          },
+          {
+            "class": "text-5xl",
+            "text": "text-5xl — Tailwind"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "title": "Responsive title",
+          "code": "<h1 class=\"text-2xl md:text-4xl lg:text-6xl font-bold\">Big Title</h1>",
+          "explanation": "Cabbirka wuu kordhaa marka screen weynaato.",
+          "classExplanations": [
+            {
+              "class": "text-2xl",
+              "meaning": "mobile size"
+            },
+            {
+              "class": "md:text-4xl",
+              "meaning": "tablet size"
+            },
+            {
+              "class": "lg:text-6xl",
+              "meaning": "desktop size"
+            }
+          ]
+        }
+      ],
+      "challenge": "Isticmaal text-5xl cinwaan yar."
+    },
+    {
+      "id": 12,
+      "type": "lesson",
+      "category": "Typography",
+      "title": "Font Weight",
+      "definition": "Font Weight wuxuu beddelaa sida qoraalku u culus yahay.",
+      "syntax": "font-{weight}",
+      "classes": [
+        "font-thin",
+        "font-extralight",
+        "font-light",
+        "font-normal",
+        "font-medium",
+        "font-semibold",
+        "font-bold",
+        "font-extrabold",
+        "font-black"
+      ],
+      "visualDemo": {
+        "kind": "weights",
+        "items": [
+          {
+            "class": "font-thin",
+            "text": "Tailwind CSS waa fudud"
+          },
+          {
+            "class": "font-extralight",
+            "text": "Tailwind CSS waa fudud"
+          },
+          {
+            "class": "font-light",
+            "text": "Tailwind CSS waa fudud"
+          },
+          {
+            "class": "font-normal",
+            "text": "Tailwind CSS waa fudud"
+          },
+          {
+            "class": "font-medium",
+            "text": "Tailwind CSS waa fudud"
+          },
+          {
+            "class": "font-semibold",
+            "text": "Tailwind CSS waa fudud"
+          },
+          {
+            "class": "font-bold",
+            "text": "Tailwind CSS waa fudud"
+          },
+          {
+            "class": "font-extrabold",
+            "text": "Tailwind CSS waa fudud"
+          },
+          {
+            "class": "font-black",
+            "text": "Tailwind CSS waa fudud"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "title": "Bold label",
+          "code": "<span class=\"font-bold text-slate-800\">Important</span>",
+          "explanation": "font-bold wuxuu qoraalka ka dhigaa mid culus.",
+          "classExplanations": [
+            {
+              "class": "font-bold",
+              "meaning": "qoraal culus"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee text leh font-semibold."
+    },
+    {
+      "id": 13,
+      "type": "lesson",
+      "category": "Spacing",
+      "title": "Padding",
+      "definition": "Padding waa meel bannaan gudaha element-ka — waxay riixdaa content-ka gudaha.",
+      "syntax": "p- | px- | py- | pt- | pb- | pl- | pr-",
+      "classes": [
+        "p-1",
+        "p-2",
+        "p-4",
+        "p-8",
+        "p-16",
+        "px-4",
+        "py-4",
+        "pt-4",
+        "pb-4",
+        "pl-4",
+        "pr-4"
+      ],
+      "visualDemo": {
+        "kind": "boxes",
+        "boxClass": "bg-emerald-500 text-white rounded border-4 border-emerald-300",
+        "items": [
+          {
+            "class": "p-2",
+            "label": "p-2"
+          },
+          {
+            "class": "p-4",
+            "label": "p-4"
+          },
+          {
+            "class": "p-8",
+            "label": "p-8"
+          },
+          {
+            "class": "px-8 py-2",
+            "label": "px/py"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "title": "Card padding",
+          "code": "<div class=\"bg-white p-6 rounded-xl shadow-md border border-slate-200\">Card Content</div>",
+          "explanation": "p-6 wuxuu siinayaa neef gudaha card-ka.",
+          "classExplanations": [
+            {
+              "class": "p-6",
+              "meaning": "padding dhanka dhammaan"
+            }
+          ]
+        }
+      ],
+      "mistake": {
+        "wrong": "padding-4",
+        "correct": "p-4",
+        "reason": "Tailwind wuxuu isticmaalaa p-4, ma aha padding-4."
+      },
+      "challenge": "Isticmaal px-6 py-3 button."
+    },
+    {
+      "id": 14,
+      "type": "lesson",
+      "category": "Spacing",
+      "title": "Margin",
+      "definition": "Margin waa meel bannaan dibadda element-ka — waxay kala fogaanaysaa elements.",
+      "syntax": "m- | mx- | my- | mt- | mb- | ml- | mr-",
+      "classes": [
+        "m-4",
+        "mx-auto",
+        "mx-4",
+        "my-4",
+        "mt-4",
+        "mb-4",
+        "ml-4",
+        "mr-4"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"bg-slate-100 p-4 rounded-xl\"><div class=\"bg-indigo-500 text-white p-2 rounded m-4\">m-4</div><div class=\"bg-cyan-500 text-white p-2 rounded mx-auto w-32 text-center\">mx-auto</div></div>"
+      },
+      "examples": [
+        {
+          "title": "Center with mx-auto",
+          "code": "<div class=\"w-48 bg-purple-500 text-white p-4 rounded-lg mx-auto text-center\">Centered</div>",
+          "explanation": "mx-auto wuxuu element-ka dhexda dhigaa.",
+          "classExplanations": [
+            {
+              "class": "mx-auto",
+              "meaning": "margin auto — dhexda"
+            },
+            {
+              "class": "w-48",
+              "meaning": "width go'an"
+            }
+          ]
+        }
+      ],
+      "note": "Padding = gudaha. Margin = dibadda.",
+      "mistake": {
+        "wrong": "margin-top-4",
+        "correct": "mt-4",
+        "reason": "Tailwind wuxuu isticmaalaa mt-4."
+      },
+      "challenge": "Ku dar mt-8 element kasta oo isku xiga."
+    },
+    {
+      "id": 15,
+      "type": "lesson",
+      "category": "Sizing",
+      "title": "Width",
+      "definition": "Width wuxuu go'aamiyaa ballaca element-ka.",
+      "syntax": "w-{value} | max-w-{size}",
+      "classes": [
+        "w-10",
+        "w-20",
+        "w-40",
+        "w-60",
+        "w-80",
+        "w-auto",
+        "w-full",
+        "w-screen",
+        "w-1/2",
+        "w-1/3",
+        "w-2/3",
+        "max-w-sm",
+        "max-w-md",
+        "max-w-lg",
+        "max-w-xl"
+      ],
+      "visualDemo": {
+        "kind": "bars",
+        "barClass": "h-6 bg-blue-500 rounded",
+        "items": [
+          {
+            "class": "w-20"
+          },
+          {
+            "class": "w-40"
+          },
+          {
+            "class": "w-60"
+          },
+          {
+            "class": "w-full"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "title": "Half width box",
+          "code": "<div class=\"w-1/2 bg-indigo-500 text-white p-4 rounded-lg text-center\">50%</div>",
+          "explanation": "w-1/2 = nuska width-ka parent-ka.",
+          "classExplanations": [
+            {
+              "class": "w-1/2",
+              "meaning": "50% width"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee div leh w-full iyo max-w-md mx-auto."
+    },
+    {
+      "id": 16,
+      "type": "lesson",
+      "category": "Sizing",
+      "title": "Height",
+      "definition": "Height wuxuu go'aamiyaa dhererka element-ka.",
+      "syntax": "h-{value} | min-h-{value}",
+      "classes": [
+        "h-10",
+        "h-20",
+        "h-40",
+        "h-60",
+        "h-auto",
+        "h-full",
+        "h-screen",
+        "min-h-screen"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"flex items-end gap-3\"><div class=\"w-16 h-10 bg-rose-500 rounded\"></div><div class=\"w-16 h-20 bg-rose-500 rounded\"></div><div class=\"w-16 h-40 bg-rose-500 rounded\"></div></div>"
+      },
+      "examples": [
+        {
+          "title": "Full screen section",
+          "code": "<section class=\"min-h-screen bg-slate-900 text-white flex items-center justify-center\">Hero</section>",
+          "explanation": "min-h-screen = ugu yaraan dhererka screen-ka.",
+          "classExplanations": [
+            {
+              "class": "min-h-screen",
+              "meaning": "minimum full viewport height"
+            },
+            {
+              "class": "flex items-center justify-center",
+              "meaning": "dhexda content"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee box leh h-40."
+    },
+    {
+      "id": 17,
+      "type": "lesson",
+      "category": "Borders",
+      "title": "Border",
+      "definition": "Border wuxuu ku darayaa xadka element-ka — width, side, iyo color.",
+      "syntax": "border | border-{width} | border-{side} | border-{color}",
+      "classes": [
+        "border",
+        "border-0",
+        "border-2",
+        "border-4",
+        "border-t",
+        "border-b",
+        "border-l",
+        "border-r",
+        "border-red-500",
+        "border-blue-500",
+        "border-green-500",
+        "border-gray-300"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"grid grid-cols-2 sm:grid-cols-4 gap-3\"><div class=\"border-2 border-red-500 p-3 rounded text-center text-xs\">border-2 red</div><div class=\"border-4 border-blue-500 p-3 rounded text-center text-xs\">border-4 blue</div><div class=\"border-t-4 border-green-500 p-3 rounded text-center text-xs\">border-t</div><div class=\"border border-gray-300 p-3 rounded text-center text-xs\">border gray</div></div>"
+      },
+      "examples": [
+        {
+          "title": "Bordered input",
+          "code": "<input class=\"border-2 border-gray-300 rounded-lg px-4 py-2 w-full\" placeholder=\"Email\" />",
+          "explanation": "border-2 + border-gray-300 = xad khafiif ah.",
+          "classExplanations": [
+            {
+              "class": "border-2",
+              "meaning": "xadka 2px"
+            },
+            {
+              "class": "border-gray-300",
+              "meaning": "midabka xadka"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee card leh border-l-4 border-indigo-500."
+    },
+    {
+      "id": 18,
+      "type": "lesson",
+      "category": "Borders",
+      "title": "Border Radius",
+      "definition": "Border Radius wuxuu wareejiyaa geesaha element-ka.",
+      "syntax": "rounded-{size}",
+      "classes": [
+        "rounded-none",
+        "rounded",
+        "rounded-sm",
+        "rounded-md",
+        "rounded-lg",
+        "rounded-xl",
+        "rounded-2xl",
+        "rounded-3xl",
+        "rounded-full"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"flex flex-wrap gap-3\"><div class=\"w-16 h-16 bg-indigo-500 rounded-none\"></div><div class=\"w-16 h-16 bg-indigo-500 rounded\"></div><div class=\"w-16 h-16 bg-indigo-500 rounded-lg\"></div><div class=\"w-16 h-16 bg-indigo-500 rounded-xl\"></div><div class=\"w-16 h-16 bg-indigo-500 rounded-full\"></div></div>"
+      },
+      "examples": [
+        {
+          "title": "Rounded avatar",
+          "code": "<div class=\"w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full\"></div>",
+          "explanation": "rounded-full wuxuu sameeyaa wareeg.",
+          "classExplanations": [
+            {
+              "class": "rounded-full",
+              "meaning": "geeso buuxda wareegsan"
+            }
+          ]
+        }
+      ],
+      "mistake": {
+        "wrong": "rounded-4xl",
+        "correct": "rounded-3xl",
+        "reason": "rounded-4xl ma aha standard Tailwind v3 class."
+      },
+      "challenge": "Samee button leh rounded-xl."
+    },
+    {
+      "id": 19,
+      "type": "lesson",
+      "category": "Effects",
+      "title": "Shadow",
+      "definition": "Shadow wuxuu siinayaa element-ka hoos hoos muuqaal ah.",
+      "syntax": "shadow-{size}",
+      "classes": [
+        "shadow-sm",
+        "shadow",
+        "shadow-md",
+        "shadow-lg",
+        "shadow-xl",
+        "shadow-2xl",
+        "shadow-none"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"grid grid-cols-2 sm:grid-cols-3 gap-4\"><div class=\"h-20 bg-white rounded-xl shadow-sm flex items-center justify-center text-xs\">sm</div><div class=\"h-20 bg-white rounded-xl shadow-md flex items-center justify-center text-xs\">md</div><div class=\"h-20 bg-white rounded-xl shadow-lg flex items-center justify-center text-xs\">lg</div><div class=\"h-20 bg-white rounded-xl shadow-xl flex items-center justify-center text-xs\">xl</div><div class=\"h-20 bg-white rounded-xl shadow-2xl flex items-center justify-center text-xs\">2xl</div><div class=\"h-20 bg-white rounded-xl shadow-none border flex items-center justify-center text-xs\">none</div></div>"
+      },
+      "examples": [
+        {
+          "title": "Card shadow",
+          "code": "<div class=\"bg-white p-6 rounded-2xl shadow-lg\">Elevated Card</div>",
+          "explanation": "shadow-lg wuxuu card-ka kor u qaadaa muuqaal ahaan.",
+          "classExplanations": [
+            {
+              "class": "shadow-lg",
+              "meaning": "hoos weyn"
+            }
+          ]
+        }
+      ],
+      "challenge": "Ku dar hover:shadow-xl card."
+    },
+    {
+      "id": 20,
+      "type": "lesson",
+      "category": "Layout",
+      "title": "Display",
+      "definition": "Display wuxuu go'aamiyaa sida element-ku u muuqdo — block, inline, flex, grid, hidden.",
+      "syntax": "block | inline | flex | grid | hidden",
+      "classes": [
+        "block",
+        "inline",
+        "inline-block",
+        "hidden",
+        "flex",
+        "inline-flex",
+        "grid",
+        "inline-grid",
+        "table"
+      ],
+      "examples": [
+        {
+          "title": "Flex container",
+          "code": "<div class=\"flex gap-4\"><span class=\"bg-blue-500 text-white px-3 py-1 rounded\">A</span><span class=\"bg-blue-500 text-white px-3 py-1 rounded\">B</span></div>",
+          "explanation": "flex wuxuu children-ka dhigaa hal saf.",
+          "classExplanations": [
+            {
+              "class": "flex",
+              "meaning": "flexbox layout"
+            },
+            {
+              "class": "gap-4",
+              "meaning": "fogaan u dhexeeya"
+            }
+          ]
+        }
+      ],
+      "note": "hidden wuxuu qariyaa element-ka oo meeshiisa wuu qaadaa.",
+      "challenge": "Beddel flex → grid oo isticmaal grid-cols-2."
+    },
+    {
+      "id": 21,
+      "type": "lesson",
+      "category": "Flexbox",
+      "title": "Flexbox",
+      "definition": "Flexbox waa hab lagu habeeyo elements-ka hal saf ama tiir.",
+      "syntax": "flex flex-{direction} justify-{align} items-{align} gap-{size}",
+      "classes": [
+        "flex",
+        "flex-row",
+        "flex-col",
+        "justify-center",
+        "justify-between",
+        "items-center",
+        "gap-4"
+      ],
+      "visualDemo": {
+        "kind": "interactive-flex",
+        "baseClass": "flex-row justify-start items-stretch gap-2",
+        "controls": [
+          {
+            "label": "Row",
+            "class": "flex-row",
+            "target": "direction"
+          },
+          {
+            "label": "Col",
+            "class": "flex-col",
+            "target": "direction"
+          },
+          {
+            "label": "Start",
+            "class": "justify-start",
+            "target": "justify"
+          },
+          {
+            "label": "Center",
+            "class": "justify-center",
+            "target": "justify"
+          },
+          {
+            "label": "Between",
+            "class": "justify-between",
+            "target": "justify"
+          },
+          {
+            "label": "Items Center",
+            "class": "items-center",
+            "target": "items"
+          },
+          {
+            "label": "Gap 8",
+            "class": "gap-8",
+            "target": "gap"
+          }
+        ]
+      },
+      "examples": [
+        {
+          "title": "Centered flex",
+          "code": "<div class=\"flex items-center justify-center gap-4 min-h-[100px] bg-slate-100 rounded-xl\"><div class=\"bg-indigo-500 text-white p-3 rounded\">1</div><div class=\"bg-indigo-500 text-white p-3 rounded\">2</div></div>",
+          "explanation": "items-center = vertical center, justify-center = horizontal center.",
+          "classExplanations": [
+            {
+              "class": "items-center",
+              "meaning": "vertical alignment"
+            },
+            {
+              "class": "justify-center",
+              "meaning": "horizontal alignment"
+            }
+          ]
+        }
+      ],
+      "mistake": {
+        "wrong": "justify-items-center (flex)",
+        "correct": "justify-center",
+        "reason": "Flexbox horizontal alignment = justify-center."
+      },
+      "challenge": "Samee navbar leh justify-between."
+    },
+    {
+      "id": 22,
+      "type": "lesson",
+      "category": "Grid",
+      "title": "Grid",
+      "definition": "Grid wuxuu u qaybiyaa page-ka columns iyo rows.",
+      "syntax": "grid grid-cols-{n} gap-{size}",
+      "classes": [
+        "grid",
+        "grid-cols-1",
+        "grid-cols-2",
+        "grid-cols-3",
+        "grid-cols-4",
+        "col-span-2",
+        "row-span-2",
+        "gap-6"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4\"><div class=\"bg-blue-500 text-white p-4 rounded-lg text-center\">1</div><div class=\"bg-blue-500 text-white p-4 rounded-lg text-center\">2</div><div class=\"bg-blue-500 text-white p-4 rounded-lg text-center col-span-1 md:col-span-2\">span 2</div><div class=\"bg-blue-500 text-white p-4 rounded-lg text-center\">4</div></div>"
+      },
+      "examples": [
+        {
+          "title": "Product grid",
+          "code": "<div class=\"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6\"><div class=\"bg-white p-4 rounded-xl shadow\">Product</div></div>",
+          "explanation": "Responsive grid — mobile 1, tablet 2, desktop 4.",
+          "classExplanations": [
+            {
+              "class": "grid-cols-1",
+              "meaning": "1 column mobile"
+            },
+            {
+              "class": "sm:grid-cols-2",
+              "meaning": "2 columns tablet"
+            },
+            {
+              "class": "lg:grid-cols-4",
+              "meaning": "4 columns desktop"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee grid 3 columns ah desktop."
+    },
+    {
+      "id": 23,
+      "type": "lesson",
+      "category": "Position",
+      "title": "Position",
+      "definition": "Position wuxuu go'aamiyaa meesha element-ku ku yaallo — static, relative, absolute, fixed, sticky.",
+      "syntax": "relative | absolute | fixed | top-{n}",
+      "classes": [
+        "static",
+        "relative",
+        "absolute",
+        "fixed",
+        "sticky",
+        "top-0",
+        "top-4",
+        "inset-0"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"relative h-32 bg-slate-100 rounded-xl border-2 border-dashed border-slate-300\"><div class=\"absolute top-4 right-4 bg-indigo-600 text-white text-xs px-3 py-1 rounded-lg\">absolute badge</div><p class=\"p-4 text-sm text-slate-500\">Parent waa relative</p></div>"
+      },
+      "examples": [
+        {
+          "title": "Absolute badge",
+          "code": "<div class=\"relative bg-slate-100 p-6 rounded-xl\"><span class=\"absolute -top-2 -right-2 bg-rose-500 text-white text-xs px-2 py-1 rounded-full\">New</span>Card</div>",
+          "explanation": "absolute child wuxuu u baahan yahay relative parent.",
+          "classExplanations": [
+            {
+              "class": "relative",
+              "meaning": "parent reference"
+            },
+            {
+              "class": "absolute",
+              "meaning": "positioned inside parent"
+            }
+          ]
+        }
+      ],
+      "challenge": "Ku dar badge absolute geeska midig kor."
+    },
+    {
+      "id": 24,
+      "type": "lesson",
+      "category": "States",
+      "title": "Hover and State Variants",
+      "definition": "Hover, focus, active, disabled — waxay beddelaan style marka user wax sameeyo.",
+      "syntax": "hover: | focus: | active: | disabled:",
+      "classes": [
+        "hover:bg-blue-700",
+        "hover:scale-105",
+        "focus:ring-2",
+        "active:scale-95",
+        "disabled:opacity-50"
+      ],
+      "examples": [
+        {
+          "title": "Interactive button",
+          "code": "<button class=\"bg-blue-600 text-white px-6 py-3 rounded-lg transition-all duration-300 hover:bg-blue-700 hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-blue-500\">Hover Me</button>",
+          "explanation": "Riix, hover, focus — dhammaan waa la arki karaa.",
+          "classExplanations": [
+            {
+              "class": "hover:bg-blue-700",
+              "meaning": "midab marka mouse-ka kor joogo"
+            },
+            {
+              "class": "hover:scale-105",
+              "meaning": "wayna marka hover"
+            },
+            {
+              "class": "focus:ring-2",
+              "meaning": "ring marka focus"
+            }
+          ]
+        }
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"flex flex-wrap gap-3\"><button class=\"bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition\">Hover</button><button class=\"bg-slate-600 text-white px-4 py-2 rounded-lg active:scale-95 transition\" onclick=\"this.blur()\">Click</button><button disabled class=\"bg-emerald-600 text-white px-4 py-2 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed\">Disabled</button></div>"
+      },
+      "challenge": "Ku dar focus:ring-indigo-500 input."
+    },
+    {
+      "id": 25,
+      "type": "lesson",
+      "category": "States",
+      "title": "Transition",
+      "definition": "Transition wuxuu sameeyaa isbeddel jilicsan oo u dhexeeya laba state.",
+      "syntax": "transition-{property} duration-{ms} ease-{type}",
+      "classes": [
+        "transition",
+        "transition-all",
+        "transition-colors",
+        "transition-transform",
+        "duration-300",
+        "ease-in-out"
+      ],
+      "examples": [
+        {
+          "title": "Smooth color change",
+          "code": "<button class=\"bg-cyan-600 text-white px-5 py-2 rounded-lg transition-colors duration-500 hover:bg-cyan-800\">Smooth</button>",
+          "explanation": "duration-500 = 500ms transition.",
+          "classExplanations": [
+            {
+              "class": "transition-colors",
+              "meaning": "midabka oo jilicsan"
+            },
+            {
+              "class": "duration-500",
+              "meaning": "waqtiga transition"
+            }
+          ]
+        }
+      ],
+      "challenge": "Ku dar transition-transform button."
+    },
+    {
+      "id": 26,
+      "type": "lesson",
+      "category": "Animation",
+      "title": "Animation",
+      "definition": "Animation wuxuu sameeyaa dhaqdhaqaaq joogto ah — spin, pulse, bounce, ping.",
+      "syntax": "animate-{name}",
+      "classes": [
+        "animate-spin",
+        "animate-ping",
+        "animate-pulse",
+        "animate-bounce"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"flex flex-wrap items-center gap-8\"><div class=\"w-10 h-10 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin\"></div><span class=\"relative flex h-4 w-4\"><span class=\"animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-75\"></span><span class=\"relative inline-flex rounded-full h-4 w-4 bg-sky-500\"></span></span><div class=\"h-8 w-24 bg-slate-200 rounded animate-pulse\"></div><div class=\"text-2xl animate-bounce\">↓</div></div>"
+      },
+      "examples": [
+        {
+          "title": "Loading spinner",
+          "code": "<div class=\"w-8 h-8 border-4 border-blue-500 border-t-transparent rounded-full animate-spin\"></div>",
+          "explanation": "animate-spin = loading indicator.",
+          "classExplanations": [
+            {
+              "class": "animate-spin",
+              "meaning": "wareeg joogto ah"
+            }
+          ]
+        }
+      ],
+      "note": "spin = loading, ping = notification, pulse = skeleton, bounce = attention.",
+      "challenge": "Samee skeleton bar leh animate-pulse."
+    },
+    {
+      "id": 27,
+      "type": "lesson",
+      "category": "Responsive",
+      "title": "Responsive Design",
+      "definition": "Responsive Design wuxuu beddelaa layout marka screen-ka is beddelo. Tailwind waa mobile-first.",
+      "syntax": "sm: | md: | lg: | xl: | 2xl:",
+      "classes": [
+        "sm:",
+        "md:",
+        "lg:",
+        "xl:",
+        "2xl:",
+        "md:flex-row",
+        "lg:grid-cols-4",
+        "hidden md:block"
+      ],
+      "examples": [
+        {
+          "title": "Responsive text",
+          "code": "<div class=\"text-sm md:text-xl lg:text-4xl font-bold text-center\">Responsive Text</div>",
+          "explanation": "Qoraalku wuu weynaadaa marka screen weynaato.",
+          "classExplanations": [
+            {
+              "class": "text-sm",
+              "meaning": "mobile"
+            },
+            {
+              "class": "md:text-xl",
+              "meaning": "tablet"
+            },
+            {
+              "class": "lg:text-4xl",
+              "meaning": "desktop"
+            }
+          ]
+        }
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"rounded-xl border p-4 space-y-3\"><p class=\"text-xs text-slate-500\">Resize browser si aad u aragto isbeddelka:</p><div class=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3\"><div class=\"bg-indigo-500 text-white p-3 rounded text-center text-sm\">Col</div><div class=\"bg-indigo-500 text-white p-3 rounded text-center text-sm\">Col</div><div class=\"bg-indigo-500 text-white p-3 rounded text-center text-sm hidden md:block\">md+</div><div class=\"bg-indigo-500 text-white p-3 rounded text-center text-sm\">Col</div></div></div>"
+      },
+      "challenge": "Samee flex-col md:flex-row layout."
+    },
+    {
+      "id": 28,
+      "type": "lesson",
+      "category": "Effects",
+      "title": "Opacity",
+      "definition": "Opacity wuxuu beddelaa sida element-ku u hufan yahay.",
+      "syntax": "opacity-{value}",
+      "classes": [
+        "opacity-0",
+        "opacity-25",
+        "opacity-50",
+        "opacity-75",
+        "opacity-100"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"flex gap-3\"><div class=\"w-16 h-16 bg-blue-600 rounded-lg opacity-25\"></div><div class=\"w-16 h-16 bg-blue-600 rounded-lg opacity-50\"></div><div class=\"w-16 h-16 bg-blue-600 rounded-lg opacity-75\"></div><div class=\"w-16 h-16 bg-blue-600 rounded-lg opacity-100\"></div></div>"
+      },
+      "examples": [
+        {
+          "title": "Disabled look",
+          "code": "<button class=\"bg-gray-400 text-white px-4 py-2 rounded-lg opacity-50 cursor-not-allowed\" disabled>Disabled</button>",
+          "explanation": "opacity-50 wuxuu muujinayaa in aan la isticmaali karin.",
+          "classExplanations": [
+            {
+              "class": "opacity-50",
+              "meaning": "50% hufan"
+            }
+          ]
+        }
+      ],
+      "challenge": "Is barbar dhig opacity-0 iyo invisible."
+    },
+    {
+      "id": 29,
+      "type": "lesson",
+      "category": "Layout",
+      "title": "Z-Index",
+      "definition": "Z-Index wuxuu go'aamiyaa stack order — kee kor yaal.",
+      "syntax": "z-{value}",
+      "classes": [
+        "z-0",
+        "z-10",
+        "z-20",
+        "z-30",
+        "z-40",
+        "z-50"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"relative h-36\"><div class=\"absolute top-4 left-4 w-24 h-24 bg-blue-500 rounded-xl z-10 flex items-center justify-center text-white text-xs font-bold\">z-10</div><div class=\"absolute top-10 left-16 w-24 h-24 bg-purple-500 rounded-xl z-20 flex items-center justify-center text-white text-xs font-bold\">z-20</div><div class=\"absolute top-16 left-28 w-24 h-24 bg-pink-500 rounded-xl z-30 flex items-center justify-center text-white text-xs font-bold\">z-30</div></div>"
+      },
+      "examples": [
+        {
+          "title": "Modal overlay",
+          "code": "<div class=\"fixed inset-0 bg-black/50 z-40\"></div>",
+          "explanation": "z-40 overlay wuxuu content-ka kor yaal.",
+          "classExplanations": [
+            {
+              "class": "z-40",
+              "meaning": "kor stack"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee 3 cards oo is dul saaran z-index kala duwan."
+    },
+    {
+      "id": 30,
+      "type": "lesson",
+      "category": "Layout",
+      "title": "Overflow",
+      "definition": "Overflow wuxuu xakameeyaa content-ka ka baxa container-ka.",
+      "syntax": "overflow-{type}",
+      "classes": [
+        "overflow-hidden",
+        "overflow-auto",
+        "overflow-scroll",
+        "overflow-x-auto",
+        "overflow-y-auto"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"grid sm:grid-cols-2 gap-4\"><div class=\"h-24 overflow-hidden border rounded-lg p-2 text-xs\">Hidden text that is too long and will be cut off at the bottom of this small container box.</div><div class=\"h-24 overflow-auto border rounded-lg p-2 text-xs\">Auto scroll text that is too long and needs scrolling inside this small container box area here.</div></div>"
+      },
+      "examples": [
+        {
+          "title": "Scrollable list",
+          "code": "<div class=\"h-32 overflow-y-auto border rounded-lg p-3 space-y-2\"><p>Item 1</p><p>Item 2</p><p>Item 3</p><p>Item 4</p><p>Item 5</p></div>",
+          "explanation": "overflow-y-auto = scroll vertical haddii loo baahdo.",
+          "classExplanations": [
+            {
+              "class": "overflow-y-auto",
+              "meaning": "scroll vertical"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee image container leh overflow-hidden rounded-xl."
+    },
+    {
+      "id": 31,
+      "type": "lesson",
+      "category": "Interaction",
+      "title": "Cursor",
+      "definition": "Cursor wuxuu beddelaa muuqaalka mouse-ka marka kor loo qaado element.",
+      "syntax": "cursor-{type}",
+      "classes": [
+        "cursor-auto",
+        "cursor-default",
+        "cursor-pointer",
+        "cursor-wait",
+        "cursor-text",
+        "cursor-move",
+        "cursor-not-allowed"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs\"><span class=\"p-3 bg-slate-100 rounded cursor-pointer text-center\">pointer</span><span class=\"p-3 bg-slate-100 rounded cursor-wait text-center\">wait</span><span class=\"p-3 bg-slate-100 rounded cursor-text text-center\">text</span><span class=\"p-3 bg-slate-100 rounded cursor-not-allowed text-center\">not-allowed</span></div>"
+      },
+      "examples": [
+        {
+          "title": "Clickable card",
+          "code": "<div class=\"p-4 bg-white rounded-xl shadow cursor-pointer hover:shadow-lg transition\">Click me</div>",
+          "explanation": "cursor-pointer wuxuu muujinayaa in la riixi karo.",
+          "classExplanations": [
+            {
+              "class": "cursor-pointer",
+              "meaning": "gacan fiiqan"
+            }
+          ]
+        }
+      ],
+      "challenge": "Ku dar cursor-not-allowed disabled button."
+    },
+    {
+      "id": 32,
+      "type": "lesson",
+      "category": "Layout",
+      "title": "Visibility",
+      "definition": "visible, invisible, hidden — saddex hab oo kala duwan oo lagu qariyo content.",
+      "syntax": "visible | invisible | hidden",
+      "classes": [
+        "visible",
+        "invisible",
+        "hidden",
+        "opacity-0"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"flex gap-4 text-xs\"><div class=\"p-3 bg-emerald-200 rounded\">visible</div><div class=\"p-3 bg-emerald-200 rounded invisible\">invisible</div><div class=\"p-3 bg-emerald-200 rounded hidden\">hidden</div><div class=\"p-3 bg-emerald-200 rounded opacity-0\">opacity-0</div></div>"
+      },
+      "examples": [
+        {
+          "title": "Mobile menu hidden",
+          "code": "<nav class=\"hidden md:flex gap-4\">Desktop Nav</nav>",
+          "explanation": "hidden mobile, md:flex tablet+.",
+          "classExplanations": [
+            {
+              "class": "hidden",
+              "meaning": "qari + qaado meel"
+            },
+            {
+              "class": "invisible",
+              "meaning": "qari laakiin meel hay"
+            }
+          ]
+        }
+      ],
+      "note": "hidden = ma muuqdo + meel ma haysto. invisible = ma muuqdo laakiin meel hay.",
+      "challenge": "Sharax farqiga invisible iyo hidden."
+    },
+    {
+      "id": 33,
+      "type": "lesson",
+      "category": "Transform",
+      "title": "Transform",
+      "definition": "Transform wuxuu beddelaa cabbirka, jihada, ama booska element-ka.",
+      "syntax": "scale-{n} | rotate-{deg} | translate-{axis}",
+      "classes": [
+        "scale-75",
+        "scale-100",
+        "scale-110",
+        "rotate-45",
+        "translate-x-4",
+        "-translate-y-4"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"flex flex-wrap gap-4 items-center\"><div class=\"w-14 h-14 bg-indigo-500 rounded-lg scale-75\"></div><div class=\"w-14 h-14 bg-indigo-500 rounded-lg scale-100\"></div><div class=\"w-14 h-14 bg-indigo-500 rounded-lg scale-110\"></div><div class=\"w-14 h-14 bg-indigo-500 rounded-lg rotate-45\"></div><div class=\"w-14 h-14 bg-indigo-500 rounded-lg translate-x-4\"></div></div>"
+      },
+      "examples": [
+        {
+          "title": "Hover scale",
+          "code": "<div class=\"w-20 h-20 bg-purple-500 rounded-xl transition-transform hover:scale-110\"></div>",
+          "explanation": "hover:scale-110 wuxuu weynayaa marka hover.",
+          "classExplanations": [
+            {
+              "class": "hover:scale-110",
+              "meaning": "10% weyn marka hover"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee icon leh rotate-12."
+    },
+    {
+      "id": 34,
+      "type": "lesson",
+      "category": "Images",
+      "title": "Object Fit",
+      "definition": "Object Fit wuxuu go'aamiyaa sida sawirku ugu habboonaado container-ka.",
+      "syntax": "object-{fit}",
+      "classes": [
+        "object-cover",
+        "object-contain",
+        "object-fill",
+        "object-none",
+        "object-scale-down"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"grid grid-cols-2 sm:grid-cols-3 gap-3\"><div class=\"h-24 w-full bg-gradient-to-br from-blue-400 to-purple-500 rounded-lg object-cover\"></div><div class=\"h-24 w-full border-2 border-dashed rounded-lg flex items-center justify-center text-xs text-slate-400\">object-cover</div><div class=\"h-24 w-full bg-gradient-to-br from-cyan-400 to-emerald-500 rounded-lg\"></div></div>"
+      },
+      "examples": [
+        {
+          "title": "Cover image",
+          "code": "<div class=\"w-32 h-32 rounded-xl overflow-hidden\"><div class=\"w-full h-full bg-gradient-to-br from-sky-400 to-indigo-600 object-cover\"></div></div>",
+          "explanation": "object-cover wuxuu buuxiyaa container-ka.",
+          "classExplanations": [
+            {
+              "class": "object-cover",
+              "meaning": "buuxi + gooy haddii loo baahdo"
+            }
+          ]
+        }
+      ],
+      "challenge": "Is barbar dhig object-cover iyo object-contain."
+    },
+    {
+      "id": 35,
+      "type": "lesson",
+      "category": "Typography",
+      "title": "Text Alignment",
+      "definition": "Text Alignment wuxuu go'aamiyaa meesha qoraalku u jeedo.",
+      "syntax": "text-left | text-center | text-right | text-justify",
+      "classes": [
+        "text-left",
+        "text-center",
+        "text-right",
+        "text-justify"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"space-y-2 text-sm\"><p class=\"text-left bg-slate-100 p-2 rounded\">text-left</p><p class=\"text-center bg-slate-100 p-2 rounded\">text-center</p><p class=\"text-right bg-slate-100 p-2 rounded\">text-right</p></div>"
+      },
+      "examples": [
+        {
+          "title": "Centered heading",
+          "code": "<h2 class=\"text-2xl font-bold text-center\">Centered Title</h2>",
+          "explanation": "text-center = dhexda.",
+          "classExplanations": [
+            {
+              "class": "text-center",
+              "meaning": "qoraal dhexda"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee footer leh text-center."
+    },
+    {
+      "id": 36,
+      "type": "lesson",
+      "category": "Typography",
+      "title": "Text Decoration",
+      "definition": "Text Decoration wuxuu ku darayaa underline, overline, ama line-through.",
+      "syntax": "underline | line-through | decoration-{color}",
+      "classes": [
+        "underline",
+        "overline",
+        "line-through",
+        "no-underline",
+        "decoration-2",
+        "decoration-blue-500"
+      ],
+      "examples": [
+        {
+          "title": "Styled link",
+          "code": "<a href=\"#\" class=\"text-blue-600 underline decoration-2 decoration-blue-500 hover:no-underline\">Read more</a>",
+          "explanation": "underline + decoration color.",
+          "classExplanations": [
+            {
+              "class": "underline",
+              "meaning": "hoos xariiq"
+            },
+            {
+              "class": "decoration-blue-500",
+              "meaning": "midabka xariiqda"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee sale price leh line-through."
+    },
+    {
+      "id": 37,
+      "type": "lesson",
+      "category": "Colors",
+      "title": "Gradient Backgrounds",
+      "definition": "Gradient wuxuu isku darayaa laba ama in ka badan midab oo jilicsan.",
+      "syntax": "bg-gradient-to-{dir} from-{color} via-{color} to-{color}",
+      "classes": [
+        "bg-gradient-to-r",
+        "bg-gradient-to-br",
+        "from-blue-500",
+        "via-purple-500",
+        "to-pink-500"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"space-y-3\"><div class=\"h-20 rounded-xl bg-gradient-to-r from-blue-500 to-purple-500\"></div><div class=\"h-20 rounded-xl bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500\"></div><div class=\"h-20 rounded-xl bg-gradient-to-br from-cyan-500 to-emerald-500\"></div></div>"
+      },
+      "examples": [
+        {
+          "title": "Gradient hero",
+          "code": "<div class=\"h-40 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 rounded-2xl flex items-center justify-center text-white font-bold\">Gradient</div>",
+          "explanation": "from, via, to = midabada gradient.",
+          "classExplanations": [
+            {
+              "class": "bg-gradient-to-r",
+              "meaning": "jihada midig"
+            },
+            {
+              "class": "from-blue-500",
+              "meaning": "midabka bilowga"
+            },
+            {
+              "class": "to-pink-500",
+              "meaning": "midabka dhamaadka"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee button leh gradient background."
+    },
+    {
+      "id": 38,
+      "type": "lesson",
+      "category": "Spacing",
+      "title": "Gap",
+      "definition": "Gap wuxuu fogaan u dhexeeyaa flex/grid children — ka fudud margin.",
+      "syntax": "gap-{size} | gap-x-{size} | gap-y-{size}",
+      "classes": [
+        "gap-2",
+        "gap-4",
+        "gap-6",
+        "gap-8",
+        "gap-x-4",
+        "gap-y-4"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"grid grid-cols-2 gap-2 mb-4\"><div class=\"bg-blue-500 h-10 rounded\"></div><div class=\"bg-blue-500 h-10 rounded\"></div></div><div class=\"grid grid-cols-2 gap-8\"><div class=\"bg-purple-500 h-10 rounded\"></div><div class=\"bg-purple-500 h-10 rounded\"></div></div>"
+      },
+      "examples": [
+        {
+          "title": "Flex with gap",
+          "code": "<div class=\"flex gap-6\"><div class=\"bg-indigo-500 text-white p-3 rounded\">A</div><div class=\"bg-indigo-500 text-white p-3 rounded\">B</div></div>",
+          "explanation": "gap-6 = spacing dhexdooda.",
+          "classExplanations": [
+            {
+              "class": "gap-6",
+              "meaning": "fogaan 1.5rem"
+            }
+          ]
+        }
+      ],
+      "note": "Gap waa ka nadiifsan margin child kasta.",
+      "challenge": "Beddel gap-2 → gap-8 oo arag farqiga."
+    },
+    {
+      "id": 39,
+      "type": "lesson",
+      "category": "Flexbox",
+      "title": "Alignment and Order",
+      "definition": "Order wuxuu beddelaa taxanaha elements-ka. place-items/content wuxuu dhexda dhigaa grid.",
+      "syntax": "order-{n} | place-items-center | place-content-center",
+      "classes": [
+        "order-first",
+        "order-last",
+        "order-1",
+        "order-2",
+        "place-items-center",
+        "place-content-center"
+      ],
+      "visualDemo": {
+        "kind": "html",
+        "html": "<div class=\"flex gap-2\"><div class=\"order-3 bg-rose-500 text-white px-3 py-2 rounded text-sm\">3rd</div><div class=\"order-1 bg-rose-500 text-white px-3 py-2 rounded text-sm\">1st</div><div class=\"order-2 bg-rose-500 text-white px-3 py-2 rounded text-sm\">2nd</div></div>"
+      },
+      "examples": [
+        {
+          "title": "Reordered items",
+          "code": "<div class=\"flex gap-2\"><span class=\"order-2 bg-slate-800 text-white px-3 py-1 rounded\">B</span><span class=\"order-1 bg-slate-800 text-white px-3 py-1 rounded\">A</span></div>",
+          "explanation": "order-1 wuxuu hor keenayaa element-ka.",
+          "classExplanations": [
+            {
+              "class": "order-1",
+              "meaning": "taxane hore"
+            }
+          ]
+        }
+      ],
+      "challenge": "Isticmaal place-items-center grid."
+    },
+    {
+      "id": 40,
+      "type": "lesson",
+      "category": "Layout",
+      "title": "Responsive Container",
+      "definition": "Container + mx-auto + max-w wuxuu sameeyaa page dhexda ah oo responsive.",
+      "syntax": "container mx-auto px-4 max-w-7xl",
+      "classes": [
+        "container",
+        "mx-auto",
+        "px-4",
+        "max-w-7xl"
+      ],
+      "examples": [
+        {
+          "title": "Page wrapper",
+          "code": "<div class=\"container mx-auto px-4 max-w-7xl py-8\"><h1 class=\"text-3xl font-bold\">My Page</h1></div>",
+          "explanation": "container wuxuu xaddidayaa width-ka screen weyn.",
+          "classExplanations": [
+            {
+              "class": "container",
+              "meaning": "responsive max width"
+            },
+            {
+              "class": "mx-auto",
+              "meaning": "dhexda"
+            },
+            {
+              "class": "px-4",
+              "meaning": "padding dhinacyada"
+            },
+            {
+              "class": "max-w-7xl",
+              "meaning": "width ugu badan"
+            }
+          ]
+        }
+      ],
+      "challenge": "Samee layout leh container mx-auto px-4."
+    },
+    {
+      "id": 41,
+      "type": "mistakes",
+      "category": "Tips",
+      "title": "Common Beginner Mistakes",
+      "definition": "Khaladaadkan ayaa badanaa bilowga ah — ka fogow!",
+      "mistakes": [
+        {
+          "wrong": "color-white",
+          "correct": "text-white",
+          "reason": "Tailwind text color = text-white."
+        },
+        {
+          "wrong": "background-blue-500",
+          "correct": "bg-blue-500",
+          "reason": "Background prefix waa bg-."
+        },
+        {
+          "wrong": "padding-4",
+          "correct": "p-4",
+          "reason": "Padding shorthand waa p-."
+        },
+        {
+          "wrong": "margin-top-4",
+          "correct": "mt-4",
+          "reason": "Margin top = mt-."
+        },
+        {
+          "wrong": "rounded-4xl",
+          "correct": "rounded-3xl",
+          "reason": "rounded-4xl ma aha standard v3."
+        },
+        {
+          "wrong": "justify-items-center (flex)",
+          "correct": "justify-center",
+          "reason": "Flex horizontal = justify-center."
+        },
+        {
+          "wrong": "bg-${color}-500 (dynamic)",
+          "correct": "bg-blue-500 (literal)",
+          "reason": "CDN ma compile-gareeyo dynamic classes."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "type": "component",
+      "category": "Components",
+      "title": "Component 1: Modern Button",
+      "definition": "Isku dar background, padding, rounded, shadow, hover, transition.",
+      "examples": [
+        {
+          "title": "Modern Save Button",
+          "code": "<button class=\"bg-blue-600 text-white px-6 py-3 rounded-lg shadow-md transition-all duration-300 hover:bg-blue-700 hover:scale-105 active:scale-95\">Save</button>",
+          "explanation": "Button professional ah oo interactive.",
+          "classExplanations": [
+            {
+              "class": "bg-blue-600",
+              "meaning": "background"
+            },
+            {
+              "class": "hover:scale-105",
+              "meaning": "hover effect"
+            },
+            {
+              "class": "active:scale-95",
+              "meaning": "click effect"
+            }
+          ]
+        }
+      ],
+      "challenge": "Beddel midabka green."
+    },
+    {
+      "id": 43,
+      "type": "component",
+      "category": "Components",
+      "title": "Component 2: Profile Card",
+      "definition": "Card leh image, name, description, follow button.",
+      "examples": [
+        {
+          "title": "Profile Card",
+          "code": "<div class=\"max-w-sm bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition\"><div class=\"h-32 bg-gradient-to-r from-indigo-500 to-purple-500\"></div><div class=\"p-6 -mt-10\"><div class=\"w-20 h-20 rounded-full bg-gradient-to-br from-cyan-400 to-blue-500 border-4 border-white\"></div><h3 class=\"mt-3 text-xl font-bold\">Amina Ali</h3><p class=\"text-gray-500 text-sm mt-1\">Frontend Student</p><button class=\"mt-4 w-full bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition\">Follow</button></div></div>",
+          "explanation": "Card dhamaystiran oo leh hover shadow.",
+          "classExplanations": [
+            {
+              "class": "rounded-2xl",
+              "meaning": "geeso wareegsan"
+            },
+            {
+              "class": "shadow-lg",
+              "meaning": "hoos"
+            },
+            {
+              "class": "hover:shadow-xl",
+              "meaning": "hover effect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "type": "component",
+      "category": "Components",
+      "title": "Component 3: Responsive Navbar",
+      "definition": "Navbar leh logo, links, mobile hamburger menu.",
+      "interactiveHtml": "<nav class=\"bg-slate-900 text-white rounded-xl p-4\"><div class=\"flex items-center justify-between\"><span class=\"font-bold text-lg\">Logo</span><button id=\"demo-nav-toggle\" type=\"button\" class=\"md:hidden p-2 rounded-lg bg-slate-800\" aria-label=\"Toggle menu\"><svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M4 6h16M4 12h16M4 18h16\"/></svg></button><div class=\"hidden md:flex gap-6 text-sm\"><a href=\"#\" class=\"hover:text-cyan-400 transition\">Home</a><a href=\"#\" class=\"hover:text-cyan-400 transition\">About</a><a href=\"#\" class=\"hover:text-cyan-400 transition\">Contact</a></div></div><div id=\"demo-nav-menu\" class=\"hidden md:hidden mt-3 flex flex-col gap-2 text-sm\"><a href=\"#\" class=\"py-2 px-3 rounded-lg hover:bg-slate-800\">Home</a><a href=\"#\" class=\"py-2 px-3 rounded-lg hover:bg-slate-800\">About</a><a href=\"#\" class=\"py-2 px-3 rounded-lg hover:bg-slate-800\">Contact</a></div></nav>",
+      "examples": [
+        {
+          "title": "Navbar structure",
+          "code": "<nav class=\"flex items-center justify-between p-4 bg-slate-900 text-white\"><span class=\"font-bold\">Logo</span><div class=\"hidden md:flex gap-6\">Links</div><button class=\"md:hidden\">☰</button></nav>",
+          "explanation": "hidden md:flex = mobile menu toggle pattern.",
+          "classExplanations": [
+            {
+              "class": "hidden md:flex",
+              "meaning": "mobile qari, desktop muuji"
+            },
+            {
+              "class": "justify-between",
+              "meaning": "logo iyo links kala fog"
+            }
+          ]
+        }
+      ],
+      "note": "Riix hamburger icon-ka kor si aad u aragto mobile menu (desktop: links waa visible)."
+    },
+    {
+      "id": 45,
+      "type": "component",
+      "category": "Components",
+      "title": "Component 4: Product Grid",
+      "definition": "Grid responsive ah oo alaab muujinaya.",
+      "examples": [
+        {
+          "title": "Product Grid",
+          "code": "<div class=\"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6\"><div class=\"bg-white p-4 rounded-xl shadow hover:shadow-lg transition\"><div class=\"h-32 bg-slate-200 rounded-lg mb-3\"></div><h4 class=\"font-semibold\">Product</h4><p class=\"text-indigo-600 font-bold mt-1\">$29</p></div><div class=\"bg-white p-4 rounded-xl shadow hover:shadow-lg transition\"><div class=\"h-32 bg-slate-200 rounded-lg mb-3\"></div><h4 class=\"font-semibold\">Product</h4><p class=\"text-indigo-600 font-bold mt-1\">$39</p></div><div class=\"bg-white p-4 rounded-xl shadow hover:shadow-lg transition\"><div class=\"h-32 bg-slate-200 rounded-lg mb-3\"></div><h4 class=\"font-semibold\">Product</h4><p class=\"text-indigo-600 font-bold mt-1\">$49</p></div><div class=\"bg-white p-4 rounded-xl shadow hover:shadow-lg transition\"><div class=\"h-32 bg-slate-200 rounded-lg mb-3\"></div><h4 class=\"font-semibold\">Product</h4><p class=\"text-indigo-600 font-bold mt-1\">$59</p></div></div>",
+          "explanation": "1 → 2 → 4 columns responsive.",
+          "classExplanations": [
+            {
+              "class": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6",
+              "meaning": "responsive product grid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "component",
+      "category": "Components",
+      "title": "Component 5: Login Form",
+      "definition": "Form leh validation fudud JavaScript ah.",
+      "interactiveHtml": "<form id=\"demo-login-form\" class=\"max-w-sm mx-auto space-y-4 bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-lg border border-slate-200 dark:border-slate-700\"><div><label for=\"demo-email\" class=\"block text-sm font-medium mb-1\">Email</label><input id=\"demo-email\" type=\"email\" class=\"w-full border-2 border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500\" placeholder=\"you@email.com\" /></div><div><label for=\"demo-password\" class=\"block text-sm font-medium mb-1\">Password</label><input id=\"demo-password\" type=\"password\" class=\"w-full border-2 border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500\" placeholder=\"••••\" /></div><button type=\"submit\" class=\"w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700 transition\">Login</button><p id=\"demo-login-msg\" class=\"text-sm\"></p></form>",
+      "examples": [
+        {
+          "title": "Login form",
+          "code": "<form class=\"max-w-sm space-y-4\"><input class=\"w-full border-2 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500\" placeholder=\"Email\" /><button class=\"w-full bg-blue-600 text-white py-3 rounded-lg\">Login</button></form>",
+          "explanation": "focus:ring-2 wuxuu muujinayaa focus state.",
+          "classExplanations": [
+            {
+              "class": "focus:ring-2 focus:ring-blue-500",
+              "meaning": "focus ring buluug"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "component",
+      "category": "Components",
+      "title": "Component 6: Alert Notifications",
+      "definition": "Success, error, warning alerts leh close button.",
+      "interactiveHtml": "<div class=\"space-y-3 max-w-md mx-auto\"><div data-alert class=\"flex items-center justify-between bg-emerald-50 border border-emerald-200 text-emerald-800 px-4 py-3 rounded-xl\"><span class=\"text-sm\">Success! Saved.</span><button data-alert-close type=\"button\" class=\"text-emerald-600 hover:text-emerald-800\" aria-label=\"Close\">✕</button></div><div data-alert class=\"flex items-center justify-between bg-rose-50 border border-rose-200 text-rose-800 px-4 py-3 rounded-xl\"><span class=\"text-sm\">Error! Try again.</span><button data-alert-close type=\"button\" class=\"text-rose-600\" aria-label=\"Close\">✕</button></div><div data-alert class=\"flex items-center justify-between bg-amber-50 border border-amber-200 text-amber-800 px-4 py-3 rounded-xl\"><span class=\"text-sm\">Warning! Check input.</span><button data-alert-close type=\"button\" class=\"text-amber-600\" aria-label=\"Close\">✕</button></div></div>",
+      "examples": [
+        {
+          "title": "Success alert",
+          "code": "<div class=\"bg-emerald-50 border border-emerald-200 text-emerald-800 px-4 py-3 rounded-xl\">Success!</div>",
+          "explanation": "Midabada waxay muujinayaan nooca alert-ka.",
+          "classExplanations": [
+            {
+              "class": "bg-emerald-50",
+              "meaning": "success background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "type": "component",
+      "category": "Components",
+      "title": "Component 7: Loading Spinner",
+      "definition": "Spinner loading ah animate-spin.",
+      "examples": [
+        {
+          "title": "Spinner",
+          "code": "<div class=\"flex items-center gap-3\"><div class=\"w-8 h-8 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin\"></div><span class=\"text-sm text-slate-500\">Loading...</span></div>",
+          "explanation": "border-t-transparent + animate-spin = spinner.",
+          "classExplanations": [
+            {
+              "class": "animate-spin",
+              "meaning": "wareeg loading"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "project",
+      "category": "Mini Project",
+      "title": "Responsive Student Profile Card",
+      "definition": "Mashruuc dhamaystiran — isku dar dhammaan utilities-ka aad baratay.",
+      "requirements": [
+        "Background color",
+        "Text colors",
+        "Font sizes & weight",
+        "Padding & Margin",
+        "Width & Border",
+        "Rounded & Shadow",
+        "Flexbox & Gap",
+        "Hover & Transition",
+        "Responsive prefixes (md:)"
+      ],
+      "steps": [
+        "Samee outer container: max-w-sm mx-auto",
+        "Ku dar card: bg-white rounded-2xl shadow-lg overflow-hidden",
+        "Ku dar header gradient: h-24 bg-gradient-to-r from-indigo-500 to-cyan-500",
+        "Avatar: w-20 h-20 rounded-full border-4 border-white -mt-10",
+        "Text: name font-bold text-xl, bio text-gray-500 text-sm",
+        "Button: w-full bg-indigo-600 hover:bg-indigo-700 transition py-2 rounded-lg",
+        "Responsive: md:max-w-md md:p-2"
+      ],
+      "examples": [
+        {
+          "title": "Final Preview",
+          "code": "<div class=\"max-w-sm mx-auto bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition\"><div class=\"h-24 bg-gradient-to-r from-indigo-500 to-cyan-500\"></div><div class=\"px-6 pb-6\"><div class=\"w-20 h-20 -mt-10 rounded-full bg-gradient-to-br from-blue-400 to-purple-500 border-4 border-white\"></div><h3 class=\"mt-3 text-xl font-bold text-slate-800\">Student Name</h3><p class=\"text-gray-500 text-sm mt-1\">Web Developer Student</p><button class=\"mt-4 w-full bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition\">Contact Me</button></div></div>",
+          "explanation": "Profile card responsive oo dhamaystiran.",
+          "classExplanations": [
+            {
+              "class": "max-w-sm mx-auto",
+              "meaning": "width + dhexda"
+            },
+            {
+              "class": "hover:shadow-xl",
+              "meaning": "hover effect"
+            },
+            {
+              "class": "transition",
+              "meaning": "jilicsan"
+            }
+          ]
+        }
+      ],
+      "studentCode": "<div class=\"max-w-sm mx-auto bg-white rounded-2xl shadow-lg overflow-hidden\">\n  <div class=\"h-24 bg-gradient-to-r from-indigo-500 to-cyan-500\"></div>\n  <div class=\"px-6 pb-6\">\n    <div class=\"w-20 h-20 -mt-10 rounded-full border-4 border-white\"></div>\n    <h3 class=\"text-xl font-bold\">Your Name</h3>\n    <p class=\"text-sm mt-1\">Your Bio</p>\n    <button class=\"mt-4 w-full py-2 rounded-lg\">Contact</button>\n  </div>\n</div>",
+      "challenge": "Buuxi classes-ka maqan: gradient avatar, text colors, button styles, hover, transition.",
+      "answer": "Ku dar bg-gradient-to-br from-blue-400 to-purple-500, text-slate-800, text-gray-500, bg-indigo-600 text-white hover:bg-indigo-700 transition"
+    },
+    {
+      "id": 50,
+      "type": "overview",
+      "category": "Practice",
+      "title": "Practice Exercises",
+      "subtitle": "Isku day guriga",
+      "items": [
+        {
+          "title": "Exercise 1",
+          "text": "Samee 3 buttons leh midabyo kala duwan."
+        },
+        {
+          "title": "Exercise 2",
+          "text": "Samee card grid 2x2 leh gap-6."
+        },
+        {
+          "title": "Exercise 3",
+          "text": "Samee navbar responsive ah."
+        },
+        {
+          "title": "Exercise 4",
+          "text": "Samee hero section leh gradient iyo text-center."
+        },
+        {
+          "title": "Exercise 5",
+          "text": "Samee form leh focus rings."
+        },
+        {
+          "title": "Exercise 6",
+          "text": "Ku dar hover effects 5 elements."
+        }
+      ],
+      "explanation": "Ku celceli — Tailwind waa la bartaa marka la sameeyo."
+    },
+    {
+      "id": 51,
+      "type": "quiz",
+      "category": "Quiz",
+      "title": "Tailwind CSS Quiz",
+      "questions": [
+        {
+          "question": "Which class gives an element a blue background?",
+          "choices": [
+            "text-blue-500",
+            "bg-blue-500",
+            "color-blue-500",
+            "background-blue"
+          ],
+          "correct": 1,
+          "explanation": "bg-blue-500 wuxuu siinayaa background buluug ah."
+        },
+        {
+          "question": "Which class centers Flexbox items horizontally?",
+          "choices": [
+            "items-center",
+            "text-center",
+            "justify-center",
+            "mx-center"
+          ],
+          "correct": 2,
+          "explanation": "justify-center wuxuu dhexda dhigaa horizontal (main axis)."
+        },
+        {
+          "question": "What does px-4 control?",
+          "choices": [
+            "Vertical margin",
+            "Horizontal padding",
+            "Horizontal margin",
+            "Text size"
+          ],
+          "correct": 1,
+          "explanation": "px-4 = padding left iyo right."
+        },
+        {
+          "question": "Which class hides an element and removes its layout space?",
+          "choices": [
+            "invisible",
+            "opacity-0",
+            "hidden",
+            "visible"
+          ],
+          "correct": 2,
+          "explanation": "hidden wuxuu qariyaa oo meeshiisa wuu qaadaa."
+        },
+        {
+          "question": "Which is correct for white text?",
+          "choices": [
+            "color-white",
+            "text-white",
+            "font-white",
+            "white-text"
+          ],
+          "correct": 1,
+          "explanation": "text-white waa sax."
+        },
+        {
+          "question": "Which class adds rounded corners (large)?",
+          "choices": [
+            "round-lg",
+            "rounded-lg",
+            "border-round-lg",
+            "radius-lg"
+          ],
+          "correct": 1,
+          "explanation": "rounded-lg waa standard class."
+        },
+        {
+          "question": "What does flex-col do?",
+          "choices": [
+            "Horizontal row",
+            "Vertical column",
+            "Hide flex",
+            "Center items"
+          ],
+          "correct": 1,
+          "explanation": "flex-col wuxuu children u dhigaa tiir (column)."
+        },
+        {
+          "question": "Which prefix is mobile-first for medium screens?",
+          "choices": [
+            "sm:",
+            "md:",
+            "lg:",
+            "xl:"
+          ],
+          "correct": 1,
+          "explanation": "md: wuxuu shaqeeyaa tablet/desktop dhexdhexaad."
+        },
+        {
+          "question": "Which class creates a smooth color transition?",
+          "choices": [
+            "animate-colors",
+            "transition-colors",
+            "color-transition",
+            "smooth-colors"
+          ],
+          "correct": 1,
+          "explanation": "transition-colors wuxuu jilicsanayaa isbeddelka midabka."
+        },
+        {
+          "question": "What does mx-auto do?",
+          "choices": [
+            "Vertical center",
+            "Horizontal center block",
+            "Max width",
+            "Auto margin all sides"
+          ],
+          "correct": 1,
+          "explanation": "mx-auto = margin left/right auto → dhexda."
+        },
+        {
+          "question": "Which animation spins an element?",
+          "choices": [
+            "animate-rotate",
+            "animate-spin",
+            "spin-animation",
+            "rotate-spin"
+          ],
+          "correct": 1,
+          "explanation": "animate-spin = loading spinner."
+        },
+        {
+          "question": "Correct padding class for all sides?",
+          "choices": [
+            "padding-4",
+            "p-4",
+            "pad-4",
+            "spacing-4"
+          ],
+          "correct": 1,
+          "explanation": "p-4 waa padding dhanka dhammaan."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "cheatsheet",
+      "category": "Reference",
+      "title": "Final Tailwind CSS Cheat Sheet",
+      "definition": "Raadi class kasta — filter garee search box.",
+      "cheatItems": [
+        {
+          "category": "Colors",
+          "class": "bg-blue-500",
+          "meaning": "Background buluug",
+          "example": "bg-blue-500"
+        },
+        {
+          "category": "Colors",
+          "class": "text-white",
+          "meaning": "Qoraal cad",
+          "example": "text-white"
+        },
+        {
+          "category": "Colors",
+          "class": "bg-gradient-to-r",
+          "meaning": "Gradient jihada midig",
+          "example": "from-blue-500 to-purple-500"
+        },
+        {
+          "category": "Typography",
+          "class": "text-xl",
+          "meaning": "Cabbir weyn",
+          "example": "text-xl font-bold"
+        },
+        {
+          "category": "Typography",
+          "class": "font-bold",
+          "meaning": "Qoraal culus",
+          "example": "font-bold"
+        },
+        {
+          "category": "Typography",
+          "class": "text-center",
+          "meaning": "Qoraal dhexda",
+          "example": "text-center"
+        },
+        {
+          "category": "Spacing",
+          "class": "p-4",
+          "meaning": "Padding dhanka dhammaan",
+          "example": "p-4"
+        },
+        {
+          "category": "Spacing",
+          "class": "px-4",
+          "meaning": "Padding horizontal",
+          "example": "px-4 py-2"
+        },
+        {
+          "category": "Spacing",
+          "class": "m-4",
+          "meaning": "Margin dhanka dhammaan",
+          "example": "m-4"
+        },
+        {
+          "category": "Spacing",
+          "class": "mx-auto",
+          "meaning": "Dhexda (block)",
+          "example": "mx-auto"
+        },
+        {
+          "category": "Spacing",
+          "class": "gap-4",
+          "meaning": "Fogaan flex/grid",
+          "example": "flex gap-4"
+        },
+        {
+          "category": "Sizing",
+          "class": "w-full",
+          "meaning": "Width 100%",
+          "example": "w-full"
+        },
+        {
+          "category": "Sizing",
+          "class": "w-1/2",
+          "meaning": "Width 50%",
+          "example": "w-1/2"
+        },
+        {
+          "category": "Sizing",
+          "class": "h-screen",
+          "meaning": "Height screen",
+          "example": "h-screen"
+        },
+        {
+          "category": "Sizing",
+          "class": "max-w-md",
+          "meaning": "Max width medium",
+          "example": "max-w-md mx-auto"
+        },
+        {
+          "category": "Borders",
+          "class": "border-2",
+          "meaning": "Xadka 2px",
+          "example": "border-2"
+        },
+        {
+          "category": "Borders",
+          "class": "border-red-500",
+          "meaning": "Midabka xadka",
+          "example": "border-red-500"
+        },
+        {
+          "category": "Borders",
+          "class": "rounded-lg",
+          "meaning": "Geeso wareegsan",
+          "example": "rounded-lg"
+        },
+        {
+          "category": "Shadows",
+          "class": "shadow-lg",
+          "meaning": "Hoos weyn",
+          "example": "shadow-lg"
+        },
+        {
+          "category": "Display",
+          "class": "flex",
+          "meaning": "Flexbox layout",
+          "example": "flex gap-4"
+        },
+        {
+          "category": "Display",
+          "class": "grid",
+          "meaning": "Grid layout",
+          "example": "grid grid-cols-3"
+        },
+        {
+          "category": "Display",
+          "class": "hidden",
+          "meaning": "Qari element",
+          "example": "hidden md:block"
+        },
+        {
+          "category": "Flexbox",
+          "class": "justify-center",
+          "meaning": "Dhexda horizontal",
+          "example": "justify-center"
+        },
+        {
+          "category": "Flexbox",
+          "class": "items-center",
+          "meaning": "Dhexda vertical",
+          "example": "items-center"
+        },
+        {
+          "category": "Flexbox",
+          "class": "flex-col",
+          "meaning": "Tiir (column)",
+          "example": "flex flex-col"
+        },
+        {
+          "category": "Grid",
+          "class": "grid-cols-3",
+          "meaning": "3 columns",
+          "example": "grid grid-cols-3"
+        },
+        {
+          "category": "Grid",
+          "class": "col-span-2",
+          "meaning": "Span 2 columns",
+          "example": "col-span-2"
+        },
+        {
+          "category": "Position",
+          "class": "relative",
+          "meaning": "Parent reference",
+          "example": "relative"
+        },
+        {
+          "category": "Position",
+          "class": "absolute",
+          "meaning": "Positioned child",
+          "example": "absolute top-4"
+        },
+        {
+          "category": "Responsive",
+          "class": "md:flex",
+          "meaning": "Flex from md up",
+          "example": "md:flex"
+        },
+        {
+          "category": "Responsive",
+          "class": "lg:grid-cols-4",
+          "meaning": "4 cols desktop",
+          "example": "lg:grid-cols-4"
+        },
+        {
+          "category": "States",
+          "class": "hover:bg-blue-700",
+          "meaning": "Hover background",
+          "example": "hover:bg-blue-700"
+        },
+        {
+          "category": "States",
+          "class": "focus:ring-2",
+          "meaning": "Focus ring",
+          "example": "focus:ring-2"
+        },
+        {
+          "category": "Transition",
+          "class": "transition-all",
+          "meaning": "Smooth all props",
+          "example": "transition-all duration-300"
+        },
+        {
+          "category": "Animation",
+          "class": "animate-spin",
+          "meaning": "Loading spin",
+          "example": "animate-spin"
+        },
+        {
+          "category": "Transform",
+          "class": "scale-110",
+          "meaning": "Weyn 110%",
+          "example": "hover:scale-110"
+        },
+        {
+          "category": "Transform",
+          "class": "rotate-45",
+          "meaning": "Wareejin 45deg",
+          "example": "rotate-45"
+        },
+        {
+          "category": "Visibility",
+          "class": "invisible",
+          "meaning": "Qari laakiin meel hay",
+          "example": "invisible"
+        },
+        {
+          "category": "Visibility",
+          "class": "opacity-50",
+          "meaning": "50% hufan",
+          "example": "opacity-50"
+        },
+        {
+          "category": "Overflow",
+          "class": "overflow-hidden",
+          "meaning": "Qari overflow",
+          "example": "overflow-hidden"
+        },
+        {
+          "category": "Cursor",
+          "class": "cursor-pointer",
+          "meaning": "Gacan fiiqan",
+          "example": "cursor-pointer"
+        },
+        {
+          "category": "Object Fit",
+          "class": "object-cover",
+          "meaning": "Buuxi sawir",
+          "example": "object-cover"
+        },
+        {
+          "category": "Layout",
+          "class": "container",
+          "meaning": "Responsive container",
+          "example": "container mx-auto"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": "closing",
+      "category": "Closing",
+      "title": "Mahadsanid!",
+      "subtitle": "Waxaad dhamaystirtay Tailwind CSS Beginner Guide",
+      "explanation": "Sii wad practice — samee components cusub adigoo isticmaalaya utilities.",
+      "items": [
+        "Baro utility classes hal mar",
+        "Isticmaal responsive prefixes",
+        "Ka fogow dynamic class names CDN-ka",
+        "Tixraac cheat sheet-ka markaad u baahato",
+        "Ku celceli mini-project-ka"
+      ]
+    }
+  ]
+}
